@@ -6,7 +6,8 @@ Gemのインストール先にも同じものが含まれていますので、実際にお試しください。
 
 &nbsp;
 
-まずは、下記の Nyleの各サンプルプログラムを簡単に起動させるためのランチャーを実行してみてください。  
+まずは、下記の Nyleの各サンプルプログラムを簡単に起動させるための
+ランチャーを実行してみてください。  
 (Ruby/GTK3だけを使用しており、Nyleは使われていません)  
 
 ### [`ruby launcher.rb`](https://github.com/spoolkitamura/nyle/tree/master/samples/launcher.rb)
