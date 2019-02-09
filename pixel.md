@@ -22,7 +22,7 @@ pixel(x, y)
 
 |内容|
 |:--|
-|色情報<br>(「#RRGGBB」の16進形式の文字列コード)<br>[Appendix3を参照](Appendix3-Colors)|
+|色情報<br>(「#RRGGBB」の16進形式の文字列コード) &nbsp;&nbsp; [Appendix3を参照](Appendix3-Colors)|
 
 &nbsp;
 

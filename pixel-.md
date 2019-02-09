@@ -15,7 +15,7 @@ pixel?(x, y, color)
 |:--|:--|
 |x|x座標|
 |y|y座標|
-|color|色情報<br>(「#RRGGBB」の16進形式の文字列コードまたは色を表すシンボル)<br>[(Appendix3を参照)](Appendix3-Colors)||
+|color|色情報<br>(「#RRGGBB」の16進形式の文字列コードまたは色を表すシンボル)<br>[Appendix3を参照](Appendix3-Colors)||
 
 &nbsp;
 
