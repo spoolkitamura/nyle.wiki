@@ -2,12 +2,12 @@
 ======================
 
 下記で紹介する各サンプルプログラムはすべて[https://github.com/spoolkitamura/nyle/tree/master/samples](https://github.com/spoolkitamura/nyle/tree/master/samples)に置かれています。  
-Gemのインストール先にも同じものが含まれていますので、実際にお試しください。  
+Gemのインストール先にも同じものが含まれていますので、実際に試してみてください。  
 
 &nbsp;
 
 まずは、下記の Nyleの各サンプルプログラムを簡単に起動させるための  
-ランチャーを実行してみてください。  
+ランチャーを実行してください。  
 (ランチャー自体は Ruby/GTK3だけを使用しており、Nyleは使われていません)  
 
 ~~~
