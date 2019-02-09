@@ -7,6 +7,16 @@
 gem install nyle
 ~~~
 
-依存パッケージの Ruby/GTK3なども一緒にインストールされます。
+依存パッケージの Ruby/GTK3なども一緒にインストールされます。  
+
+&nbsp;
+
+ただし、Windows環境で gtk3-3.3.0を使用する場合は、  
+下記のように `rsvg2`を追加でインストールしてください。  
+(gtk3-3.3.1以降あるいは macOS環境や Linux環境であれば下記は不要です)  
+
+~~~
+gem install rsvg2 -v 3.3.0
+~~~
 
 &nbsp;
