@@ -24,7 +24,7 @@ draw_text(x, y, text, {options})
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
 |size|フォントのサイズ(ピクセル)||32|
-|color|文字列の色|#RGBA形式の文字列または色を表すシンボル<br>[(Appendix3を参照)](Appendix3-Colors)|:BLACK|
+|color|文字列の色|「#RRGGBB」の16進形式の文字列コードまたは色を表すシンボル<br>[(Appendix3を参照)](Appendix3-Colors)|:BLACK|
 |a|文字列の色のα値|0.0～1.0|1.0|
 |font|フォントの名前|おもなフォント名は [Appendix4を参照](Appendix4-Fonts)|"sans-serif"|
 |bold|太字|true &nbsp;&nbsp;&nbsp; 太字にする<br>false &nbsp;&nbsp; 太字にしない|false|
