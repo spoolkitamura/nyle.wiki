@@ -7,8 +7,8 @@
 * チュートリアル
   * [基本的なコーディング](Tutorial-A)
   * [画像ファイルの扱い](Tutorial-B)
-  * [(#)複数画面の切替え]()
-* [(#)ヒント集(Tips)]()
+  * [(#)複数画面の切替え]() ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
+* [ヒント集(Tips)](Tips)
 * [サンプルプログラム紹介](Samples)
 * APIリファレンス
   * [API一覧](API-Summary)
