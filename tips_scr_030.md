@@ -31,7 +31,10 @@ Screen.new.show_all
 Gtk.main
 ~~~
 
-![](images/tips_scr_030_a.gif)
+[実行結果]
+
+|![](images/tips_scr_030_a.gif)|
+|:-:|
 
 &nbsp;
 
@@ -58,5 +61,10 @@ Screen.new.show_all
 Gtk.main
 ~~~
 
-![](images/tips_scr_030_b.gif)
+[実行結果]
+
+|![](images/tips_scr_030_b.gif)|
+|:-:|
+
+&nbsp;
 
