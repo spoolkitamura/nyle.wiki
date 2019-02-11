@@ -10,8 +10,6 @@ Screenクラスを初期化する際に、前の描画内容を残すかどう�
 
 &nbsp;
 
----
-
 * デフォルト(前の描画内容を残さない)
 
 ~~~ruby
@@ -33,7 +31,7 @@ Screen.new.show_all
 Gtk.main
 ~~~
 
-![](images/tips_scr_030a.gif)
+![](images/tips_scr_030_a.gif)
 
 &nbsp;
 
@@ -60,5 +58,5 @@ Screen.new.show_all
 Gtk.main
 ~~~
 
-![](images/tips_scr_030b.gif)
+![](images/tips_scr_030_b.gif)
 

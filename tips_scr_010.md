@@ -10,8 +10,6 @@ Screenクラスを初期化する際に、画面のサイズを指定するこ�
 
 &nbsp;
 
----
-
 * デフォルト(640x480)のサイズの画面
 
 ~~~ruby
@@ -26,6 +24,10 @@ end
 Screen.new.show_all
 Gtk.main
 ~~~
+
+[実行結果]
+
+![](images/tips_scr_010_a.gif)
 
 ---
 
@@ -43,3 +45,10 @@ end
 Screen.new.show_all
 Gtk.main
 ~~~
+
+[実行結果]
+
+![](images/tips_scr_010_b.gif)
+
+&nbsp;
+

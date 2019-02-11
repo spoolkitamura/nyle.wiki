@@ -10,8 +10,6 @@ Screenクラスを初期化する際に、画面の背景色を指定するこ�
 
 &nbsp;
 
----
-
 * デフォルト(白)の画面
 
 ~~~ruby
@@ -26,6 +24,10 @@ end
 Screen.new.show_all
 Gtk.main
 ~~~
+
+[実行結果]
+
+![](images/tips_scr_020_a.gif)
 
 ---
 
@@ -43,3 +45,10 @@ end
 Screen.new.show_all
 Gtk.main
 ~~~
+
+[実行結果]
+
+![](images/tips_scr_020_b.gif)
+
+&nbsp;
+
