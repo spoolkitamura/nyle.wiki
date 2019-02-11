@@ -11,8 +11,6 @@
 
 &nbsp;
 
----
-
 * 色の指定方法の例
 
 ~~~ruby
@@ -48,4 +46,6 @@ Gtk.main
 [実行結果]
 
 ![](images/tips_clr_010.png)
+
+&nbsp;
 

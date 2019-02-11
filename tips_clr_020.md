@@ -7,6 +7,8 @@
 [関連情報]  
 [[Appendix3-Colors]]  
 
+&nbsp;
+
 * 枠の色と中の色を別々にする
 
 ~~~ruby
@@ -34,5 +36,9 @@ Screen.new.show_all
 Gtk.main
 ~~~
 
+[実行結果]
+
 ![](images/tips_clr_020.png)
+
+&nbsp;
 

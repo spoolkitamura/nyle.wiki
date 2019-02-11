@@ -3,7 +3,6 @@
 
 Screenクラスを初期化する際に、前の描画内容を残すかどうかを指定することができます。  
 下記のように、superメソッド呼出し時のオプション`trace`を `true`にすると前の描画内容が残るようになります。  
-(２つのプログラムの実行結果の違いを比べてみてください)  
 
 [関連情報]  
 [[Nyle-Screen]]  
@@ -47,7 +46,7 @@ require 'nyle'
 
 class Screen < Nyle::Screen
   def initialize
-    super({trace: true})
+    super({trace: true})   # trace: true を指定すると描画内容が残る
     @x = 0
   end
   def draw

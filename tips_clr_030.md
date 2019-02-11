@@ -12,6 +12,8 @@
 [color_pixel.rb の紹介](Samples#color_pixelrb)  
 [color_pixel.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/color_pixel.rb)  
 
+&nbsp;
+
 ・`pixel`メソッドを使った色の取得
 
 ~~~ruby
@@ -35,9 +37,13 @@ Screen.new.show_all
 Gtk.main
 ~~~
 
+[実行結果]
+
 ![](images/tips_clr_030a.png)
 
 &nbsp;
+
+---
 
 ・`pixel?`メソッドを使った色のチェック
 
@@ -67,4 +73,8 @@ Screen.new.show_all
 Gtk.main
 ~~~
 
+[実行結果]
+
 ![](images/tips_clr_030b.png)
+
+&nbsp;
