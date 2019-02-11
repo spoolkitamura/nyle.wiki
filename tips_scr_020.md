@@ -27,7 +27,7 @@ Gtk.main
 
 [実行結果]
 
-![](images/tips_scr_020_a.gif)
+![](images/tips_scr_020_a.png)
 
 ---
 
@@ -48,7 +48,7 @@ Gtk.main
 
 [実行結果]
 
-![](images/tips_scr_020_b.gif)
+![](images/tips_scr_020_b.png)
 
 &nbsp;
 
