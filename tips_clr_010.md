@@ -9,6 +9,10 @@
 [関連情報]  
 [[Appendix3-Colors]]  
 
+&nbsp;
+
+---
+
 * 色の指定方法の例
 
 ~~~ruby
@@ -40,6 +44,8 @@ end
 Screen.new.show_all
 Gtk.main
 ~~~
+
+[実行結果]
 
 ![](images/tips_clr_010.png)
 
