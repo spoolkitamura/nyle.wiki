@@ -35,7 +35,7 @@
 ### その他
 * [drawと updateのどちらに書けばいい？](tips_etc_010)
 * [メソッドで「Nyle.」修飾子を省くには？](tips_etc_020)
-* 円弧やベジェ曲線は書けないの？ ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
+* 円弧やベジェ曲線を書くには？ ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
 * Ruby/Gtk3のいろいろなウィジットと一緒に使うには？ ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
 * [画面表示の速さを調節するには？](tips_etc_050)
 
