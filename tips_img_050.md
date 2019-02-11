@@ -11,6 +11,8 @@
 [関連情報]  
 [[load_image_tiles]]  
 
+&nbsp;
+
 * 縦１行×横９列のコマ画像の処理例
 
 ~~~ruby
@@ -36,6 +38,8 @@ Gtk.main
 
 ![](images/tips_img_050.gif)  
 ![](images/jump_91_arrow.png)  
+
+---
 
 * 縦３行×横３列のコマ画像(横方向の順序での並び)の処理例
 
@@ -63,6 +67,8 @@ Gtk.main
 
 ![](images/tips_img_050.gif)
 ![](images/jump_33h_arrow.png)  
+
+---
 
 * 縦３行×横３列のコマ画像(縦方向の順序での並び)の処理例
 
