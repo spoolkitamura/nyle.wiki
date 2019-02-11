@@ -7,6 +7,10 @@
 [関連情報]  
 [[load_image]]  
 
+&nbsp;
+
+---
+
 * 画像のサイズを調べる
 
 下記のように、`@image`の `.width` および `.height`で画像のサイズが得られます。  
@@ -28,6 +32,8 @@ end
 Screen.new.show_all
 Gtk.main
 ~~~
+
+[実行結果]
 
 ![](images/tips_img_010.png)  
 
