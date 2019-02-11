@@ -4,9 +4,9 @@
 `load_image_tiles`メソッドでは、１つの画像を分割して  
 小分けにされた各画像を２次元配列として得ることができます。  
 
-ただ、画像ファイルの内容によっては１次元配列の方が処理しやすい  
-ケースもありますので、その際は Rubyの配列に備わっているメソッドを使って  
-１元の配列に変換してください。  
+ただ、画像ファイルの内容によっては１次元配列の方が処理しやすいケースも  
+ありますので、その際は下記の各例のように Rubyの配列に備わっている  
+`flatten` や `transpose` などのメソッドを使って１元の配列に変換してください。  
 
 [関連情報]  
 [[load_image_tiles]]  
@@ -35,6 +35,7 @@ end
 Screen.new.show_all
 Gtk.main
 ~~~
+[実行結果]および[画像ファイル(jump_91.png)]
 
 ![](images/tips_img_050.gif)  
 ![](images/jump_91_arrow.png)  
@@ -65,6 +66,8 @@ Screen.new.show_all
 Gtk.main
 ~~~
 
+[実行結果]および[画像ファイル(jump_33h.png)]
+
 ![](images/tips_img_050.gif)
 ![](images/jump_33h_arrow.png)  
 
@@ -93,6 +96,7 @@ Screen.new.show_all
 Gtk.main
 ~~~
 
+[実行結果]および[画像ファイル(jump_33v.png)]
 ![](images/tips_img_050.gif)
 ![](images/jump_33v_arrow.png)  
 

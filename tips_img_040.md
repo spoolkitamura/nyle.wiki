@@ -9,6 +9,8 @@
 [[rotate]]  
 [[save]]  
 
+&nbsp;
+
 * 画像を表示する(そのまま)
 
 ~~~ruby
@@ -28,7 +30,11 @@ Screen.new.show_all
 Gtk.main
 ~~~
 
+[実行結果]
+
 ![](images/tips_img_040_a.png)  
+
+---
 
 * 画像を表示する(180度回転)
 
@@ -60,6 +66,8 @@ end
 Screen.new.show_all
 Gtk.main
 ~~~
+
+[実行結果]
 
 ![](images/tips_img_040_b.png)  
 

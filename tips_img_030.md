@@ -26,7 +26,11 @@ Screen.new.show_all
 Gtk.main
 ~~~
 
+[実行結果]
+
 ![](images/tips_img_030_a.png)  
+
+---
 
 * 画像を表示する(横1.3倍、縦0.7倍)
 
@@ -46,6 +50,8 @@ end
 Screen.new.show_all
 Gtk.main
 ~~~
+
+[実行結果]
 
 ![](images/tips_img_030_b.png)  
 

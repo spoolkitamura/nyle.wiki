@@ -8,6 +8,8 @@
 [関連情報]  
 [[draw_image]]  
 
+&nbsp;
+
 * 画像を表示する(画像の左上を基点座標; デフォルト)
 
 ~~~ruby
@@ -32,7 +34,11 @@ Screen.new.show_all
 Gtk.main
 ~~~
 
+[実行結果]
+
 ![](images/tips_img_020_a.png)  
+
+---
 
 * 画像を表示する(画像の中心を基点座標)
 
@@ -57,6 +63,8 @@ end
 Screen.new.show_all
 Gtk.main
 ~~~
+
+[実行結果]
 
 ![](images/tips_img_020_b.png)  
 
