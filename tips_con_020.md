@@ -8,9 +8,9 @@
 `key_press?`はキーボードが押された瞬間だけ `true`を返します。  
 
 [関連情報]  
-[[key_down?]]  
-[[key_press?]]  
-[[key_release?]]  
+[[key_down-]]  
+[[key_press-]]  
+[[key_release-]]  
 [[Appendix2-Keycodes]]
 
 &nbsp;

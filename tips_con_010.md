@@ -8,9 +8,9 @@
 `mouse_press?`はマウスが押された瞬間だけ `true`を返します。  
 
 [関連情報]  
-[[mouse_down?]]  
-[[mouse_press?]]  
-[[mouse_release?]]  
+[[mouse_down-]]  
+[[mouse_press-]]  
+[[mouse_release-]]  
 [[Appendix1-MouseButtons]]
 
 &nbsp;
