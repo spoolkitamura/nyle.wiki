@@ -8,6 +8,10 @@ Screenクラスを初期化する際に、画面のサイズを指定するこ�
 [[Nyle-Screen]]  
 [[Appendix3-Colors]]  
 
+&nbsp;
+
+---
+
 * デフォルト(640x480)のサイズの画面
 
 ~~~ruby
@@ -22,6 +26,8 @@ end
 Screen.new.show_all
 Gtk.main
 ~~~
+
+---
 
 * 240x240のサイズの画面
 
