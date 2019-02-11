@@ -35,7 +35,7 @@ end
 Screen.new.show_all
 Gtk.main
 ~~~
-[実行結果]および[画像ファイル(jump_91.png)]
+[実行結果]および[画像ファイル(jump_91.png)]  
 
 ![](images/tips_img_050.gif)  
 ![](images/jump_91_arrow.png)  
@@ -66,7 +66,7 @@ Screen.new.show_all
 Gtk.main
 ~~~
 
-[実行結果]および[画像ファイル(jump_33h.png)]
+[実行結果]および[画像ファイル(jump_33h.png)]  
 
 ![](images/tips_img_050.gif)
 ![](images/jump_33h_arrow.png)  
@@ -96,7 +96,8 @@ Screen.new.show_all
 Gtk.main
 ~~~
 
-[実行結果]および[画像ファイル(jump_33v.png)]
+[実行結果]および[画像ファイル(jump_33v.png)]  
+
 ![](images/tips_img_050.gif)
 ![](images/jump_33v_arrow.png)  
 
