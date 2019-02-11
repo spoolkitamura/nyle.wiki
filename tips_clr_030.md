@@ -39,7 +39,7 @@ Gtk.main
 
 [実行結果]
 
-![](images/tips_clr_030a.png)
+![](images/tips_clr_030_a.png)
 
 &nbsp;
 
@@ -75,6 +75,6 @@ Gtk.main
 
 [実行結果]
 
-![](images/tips_clr_030b.png)
+![](images/tips_clr_030_b.png)
 
 &nbsp;
