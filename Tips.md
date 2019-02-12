@@ -8,8 +8,6 @@
 * [画面のサイズを指定するには？](tips_scr_010)
 * [画面の背景色を指定するには？](tips_scr_020)
 * [前に描画した内容が残るようにするには？](tips_scr_030)
-* 複数のシーンを切り替えるには？ ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
-* 一定時間だけ画面を止めるには？ ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
 
 ### 色に関すること
 * [図形や文字の色を指定するには？](tips_clr_010)
@@ -31,11 +29,14 @@
 * [キーボードが押されたかどうかを調べるには？](tips_con_020)
 * [カーソルキーにあわせて描画位置を上下左右に動かすには？](tips_con_030)
 
+### 応用
+* 複数のシーンを切り替えるには？ ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
+* Ruby/Gtk3のいろいろなウィジットと一緒に使うには？ ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
+* 円弧やベジェ曲線を書くには？ ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
+* 一定時間だけ画面を止めるには？ ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
 
 ### その他
 * [drawと updateのどちらに書けばいい？](tips_etc_010)
 * [メソッドで「Nyle.」修飾子を省くには？](tips_etc_020)
-* 円弧やベジェ曲線を書くには？ ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
-* Ruby/Gtk3のいろいろなウィジットと一緒に使うには？ ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
 * [画面表示の速さを調節するには？](tips_etc_050)
 
