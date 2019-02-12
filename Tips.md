@@ -29,11 +29,11 @@
 * [キーボードが押されたかどうかを調べるには？](tips_con_020)
 * [カーソルキーにあわせて描画位置を上下左右に動かすには？](tips_con_030)
 
-### 応用
-* 複数のシーンを切り替えるには？ ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
-* Ruby/Gtk3のいろいろなウィジットと一緒に使うには？ ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
-* 円弧やベジェ曲線を書くには？ ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
-* 一定時間だけ画面を止めるには？ ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
+### 応用 ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
+* 複数のシーンを切り替えるには？
+* Ruby/Gtk3のいろいろなウィジットと一緒に使うには？
+* 円弧やベジェ曲線を書くには？
+* 一定時間だけ画面を止めるには？
 
 ### その他
 * [drawと updateのどちらに書けばいい？](tips_etc_010)
