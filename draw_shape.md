@@ -6,7 +6,7 @@ draw_shape
 
 複数の頂点座標を直線で結んで図形を描きます。
 
-draw_line(points, {options})
+draw_shape(points, {options})
 ------------------------------------
 
 引数

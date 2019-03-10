@@ -36,7 +36,7 @@ Nyle.draw_image(10, 10, image)
 
 ~~~ruby
 # 基点(150, 10)が画像の中心になるように imageを表示します。
-Nyle.draw_image(150, 10, image, {pos: :center})
+Nyle.draw_image(150, 10, image, {pos: :CENTER})
 ~~~
 
 ~~~ruby
