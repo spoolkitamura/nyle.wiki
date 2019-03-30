@@ -22,7 +22,7 @@ class Screen < Nyle::Screen
 end
 
 Screen.new.show_all
-Gtk.main
+Nyle.main
 ~~~
 
 つぎに、`initialize`メソッドに画像ファイルを読み込む処理を書ます。  
@@ -42,7 +42,7 @@ class Screen < Nyle::Screen
 end
 
 Screen.new.show_all
-Gtk.main
+Nyle.main
 ~~~
 
 ![](images/tut_b10.png)
@@ -68,7 +68,7 @@ class Screen < Nyle::Screen
 end
 
 Screen.new.show_all
-Gtk.main
+Nyle.main
 ~~~
 
 ![](images/tut_b20.png)
@@ -97,7 +97,7 @@ class Screen < Nyle::Screen
 end
 
 Screen.new.show_all
-Gtk.main
+Nyle.main
 ~~~
 
 ![](images/tut_b30.png)
@@ -131,7 +131,7 @@ class Screen < Nyle::Screen
 end
 
 Screen.new.show_all
-Gtk.main
+Nyle.main
 ~~~
 
 ![](images/tut_b40.png)

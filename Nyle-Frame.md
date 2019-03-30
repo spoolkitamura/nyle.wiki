@@ -14,7 +14,7 @@ Nyle::Frame
 
 コンストラクタ
 
-new(width, height, {options})
+new(width, height)
 -----------
 
 引数
@@ -23,14 +23,6 @@ new(width, height, {options})
 |:--|:--|:--|:--|
 |width|フレームの幅||640|
 |height|フレームの高さ||480|
-
-&nbsp;
-
-オプション({options})
-
-|名前|説明|有効値|デフォルト値|
-|:--|:--|:--|:--|
-|title|フレームの表示タイトル||'Nyle'|
 
 &nbsp;
 
@@ -46,19 +38,34 @@ Nyle::Frame.new
 Nyle::Frame.new(400, 300)
 ~~~
 
-~~~ruby
-# 400x300のサイズで表示タイトルが 'Sample'のフレームを生成します。
-Nyle::Frame.new(400, 300, {title: 'Sample'})
-~~~
-
-~~~ruby
-# デフォルトサイズ(640x480)で表示タイトルが 'Sample'のフレームを生成します。
-frame = Nyle::Frame.new({title: 'Sample'})
-~~~
-
 ---
 
 インスタンスメソッド
+
+show_all({options})
+---------------
+
+フレームを表示します。
+
+オプション({options})
+
+|名前|説明|有効値|デフォルト値|
+|:--|:--|:--|:--|
+|title|フレーム(Nyle::Frame)の<br>表示タイトル||'Nyle'|
+|interval|画面描画の時間間隔<br>(ミリ秒)|5～1000|15<br>([NYLE_INTERVAL](NYLE_INTERVAL)の説明も参照してください)|
+
+&nbsp;
+
+使用例
+
+~~~ruby
+# 'Nyle Application'というタイトルで
+# 画面描画の時間間隔が 30ミリ秒のフレーム(Nyle::Frame)を表示します。
+
+frame.show_all({title: 'Nyle Application', interval: 30})
+~~~
+
+&nbsp;
 
 set_current(screen)
 ---------------
@@ -81,22 +88,18 @@ frame.set_current(screen1)
 ~~~
 
 &nbsp;
-&nbsp;
-
-
-インスタンスメソッド
 
 close
 -----
 
-フレームを閉じて終了させます。
+フレームを閉じて Nyleアプリケーションを終了します。
 
 &nbsp;
 
 使用例
 
 ~~~ruby
-# frame(Nyle::Frame)を閉じます。
+# frame(Nyle::Frame)を閉じて Nyleアプリケーションを終了します。
 frame.close
 ~~~
 

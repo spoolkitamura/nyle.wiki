@@ -30,8 +30,8 @@ new(width, height, {options})
 
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
-|bgcolor|スクリーンの背景色|「#RRGGBB」の16進形式の文字列コードまたは色を表すシンボル<br>[(Appendix3を参照)](Appendix3-Colors)|:WHITE|
-|trace|スクリーンの描画軌跡属性|true &nbsp;&nbsp;&nbsp; 描画軌跡あり<br>false  &nbsp;&nbsp; 描画軌跡なし|false|
+|bgcolor|スクリーンの<br>背景色|「#RRGGBB」の16進形式の文字列コード<br>または色を表すシンボル<br>[(Appendix3を参照)](Appendix3-Colors)|:WHITE|
+|trace|スクリーンの<br>描画軌跡属性|true &nbsp;&nbsp;&nbsp; 描画軌跡あり<br>false  &nbsp;&nbsp; 描画軌跡なし|false|
 
 &nbsp;
 
@@ -66,24 +66,72 @@ screen = Nyle::Screen.new({bgcolor: :BLACK, trace: true})
 
 インスタンスメソッド
 
-show_all(title)
+show_all({options})
 ---------------
 
 フレーム(Nyle::Frame)を生成してスクリーンを表示します。
 
-引数
+オプション({options})
 
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
-|title|フレーム(Nyle::Frame)の表示タイトル||'Nyle'|
+|title|フレーム(Nyle::Frame)の<br>表示タイトル||'Nyle'|
+|interval|画面描画の時間間隔<br>(ミリ秒)|5～1000|15<br>([NYLE_INTERVAL](NYLE_INTERVAL)の説明も参照してください)|
 
 &nbsp;
 
 使用例
 
 ~~~ruby
-# 'Nyle Application'というタイトルのフレーム(Nyle::Frame)を生成してスクリーンを表示します。
-scree.show_all('Nyle Application')
+# 'Nyle Application'というタイトルで
+# 画面描画の時間間隔が 30ミリ秒のフレーム(Nyle::Frame)を生成して
+# スクリーンを表示します。
+
+screen.show_all({title: 'Nyle Application', interval: 30})
+~~~
+
+&nbsp;
+
+start(*args)
+------------
+
+スクリーン(Nyle::Screen)の初期設定から Nyleアプリケーションの開始まで  
+下記の一連の処理をまとめておこないます。
+
+- Nyle::Screen#setupメソッドの実行
+- Nyle::Screen#show_allの実行
+- Nyle.mainの実行
+
+単一のスクリーン(Nyle::Screen)のみで構成されるような<br>単純な Nyleアプリケーションを開始させるための糖衣構文です。  
+下記の２つの構文は同じ意味になります。
+
+~~~ruby
+screen.setup
+screen.show_all(title: 'Nyle Application')
+Nyle.main
+~~~
+
+~~~ruby
+screen.start(title: 'Nyle Application')
+~~~
+
+引数
+
+|名前|説明|有効値|デフォルト値|
+|:--|:--|:--|:--|
+|*start|スクリーン(Nyle::Screen)の<br>`show_all`に渡される任意の引数|||
+
+&nbsp;
+
+使用例
+
+~~~ruby
+# スクリーン(Nyle::Screen)の初期設定をおこない、
+# 'Nyle Application'というタイトルで
+# 画面描画の時間間隔が 30ミリ秒のフレーム(Nyle::Frame)を生成して
+# Nyleアプリケーションを開始します。
+
+screen.start({title: 'Nyle Application', interval: 30})
 ~~~
 
 ---
@@ -91,6 +139,11 @@ scree.show_all('Nyle Application')
 抽象メソッド
 
 下記の各メソッドは、Nyle::Screenを継承したサブクラス内で処理を実装するためのものです。
+
+setup
+-----
+
+スクリーン(Nyle::Screen)の startメソッドから呼び出される初期設定用メソッド
 
 draw
 ----

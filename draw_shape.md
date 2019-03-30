@@ -26,7 +26,7 @@ draw_shape(points, {options})
 |a|線の色のα値|0.0～1.0|1.0|
 |fill|塗りつぶし|true &nbsp;&nbsp;&nbsp; 図形を塗りつぶす<br>false &nbsp;&nbsp; 図形を塗りつぶさない|false|
 |close|閉鎖図形<br>(始点と終点の結合)|true &nbsp;&nbsp;&nbsp; 閉鎖図形にする<br>false &nbsp;&nbsp; 閉鎖図形にしない|false|
-|cap|線端の形状<br>(始点と終点のみ有効)|:BUTT &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 通常<br>:ROUND &nbsp;&nbsp;&nbsp;&nbsp; 丸み<br>:SQUARE &nbsp;&nbsp;&nbsp; 角|:BUTT|
+|cap|線端の形状|:BUTT &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 通常<br>:ROUND &nbsp;&nbsp;&nbsp;&nbsp; 丸み<br>:SQUARE &nbsp;&nbsp;&nbsp; 角|:BUTT|
 
 &nbsp;
 

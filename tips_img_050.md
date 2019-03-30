@@ -32,8 +32,8 @@ class Screen < Nyle::Screen
   end
 end
 
-Screen.new.show_all
-Gtk.main
+Screen.new.show_all({interval: 80})
+Nyle.main
 ~~~
 [実行結果] および [画像ファイル(jump_91.png)]  
 
@@ -62,8 +62,8 @@ class Screen < Nyle::Screen
   end
 end
 
-Screen.new.show_all
-Gtk.main
+Screen.new.show_all({interval: 80})
+Nyle.main
 ~~~
 
 [実行結果] および [画像ファイル(jump_33h.png)]  
@@ -92,8 +92,8 @@ class Screen < Nyle::Screen
   end
 end
 
-Screen.new.show_all
-Gtk.main
+Screen.new.show_all({interval: 80})
+Nyle.main
 ~~~
 
 [実行結果] および [画像ファイル(jump_33v.png)]  

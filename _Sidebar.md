@@ -4,6 +4,11 @@
   * [インストール方法](Installation)
   * [使い方](Usage)
   * [動作環境](Environment)
+  * [履歴](History)
+* サンプルプログラム紹介
+  * [実行方法](Samples)
+  * [Basic](Samples#basic)
+  * [Application](Samples#application)
 * チュートリアル
   * [基本的なコーディング](Tutorial-A)
   * [画像ファイルの扱い](Tutorial-B)
@@ -16,9 +21,8 @@
   * [マウスやキーボードに関すること](Tips#%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%84%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8)
   * 応用 ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
   * [その他](Tips#%E3%81%9D%E3%81%AE%E4%BB%96)
-* [サンプルプログラム紹介](Samples)
+* [API一覧](API-Summary)
 * APIリファレンス
-  * [API一覧](API-Summary)
   * 描画系メソッド
     * [[draw_line]]
     * [[draw_rect]]
@@ -31,13 +35,14 @@
     * [[save_image]]
     * [[pixel]]
     * [pixel?](pixel-)
+    * [[clear]]
     * [[translate]]
     * [[rotate]]
     * [[scale]]
     * [[save]]
   * 状態参照系メソッド
-    * [[screen_width]]
-    * [[screen_height]]
+    * [screen_width / w](screen_width)
+    * [screen_height / h](screen_height)
     * [[mouse_x]]
     * [[mouse_y]]
     * [mouse_down?](mouse_down-)
@@ -52,7 +57,11 @@
     * [[cursor_y]]
   * その他メソッド
     * [[cr]]
+    * [[running_time]]
+    * [[main]]
     * [[quit]]
+    * [[create_screen]]
+    * [[create_frame]]
   * クラス
     * [Nyle::Screen](Nyle-Screen)
     * [Nyle::Frame](Nyle-Frame)

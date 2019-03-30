@@ -22,7 +22,7 @@ class Screen < Nyle::Screen
 end
 
 Screen.new.show_all
-Gtk.main
+Nyle.main
 ~~~
 
 ![](images/tut_a10.png)
@@ -30,7 +30,7 @@ Gtk.main
 少し長く感じるかもしれませんが、これが Nyleのプログラムの雛形になるコードです。  
 
 `Nyle::Screen`クラスから派生させた `Screen`クラスを定義して、  
-そのインスタンを生成してから Gtkのメインループを実行します。
+そのインスタンを生成してから Nyleのメインループを実行します。
 
 ---
 
@@ -51,7 +51,7 @@ class Screen < Nyle::Screen
 end
 
 Screen.new.show_all
-Gtk.main
+Nyle.main
 ~~~
 
 ![](images/tut_a20.png)
@@ -83,7 +83,7 @@ class Screen < Nyle::Screen
 end
 
 Screen.new.show_all
-Gtk.main
+Nyle.main
 ~~~
 
 ![](images/tut_a30.png)
@@ -115,7 +115,7 @@ class Screen < Nyle::Screen
 end
 
 Screen.new.show_all
-Gtk.main
+Nyle.main
 ~~~
 
 ![](images/tut_a40.png)
@@ -153,7 +153,7 @@ class Screen < Nyle::Screen
 end
 
 Screen.new.show_all
-Gtk.main
+Nyle.main
 ~~~
 
 これを実行しても、先ほどの(4)のプログラムと同じで止まったままですが、  
@@ -196,7 +196,7 @@ class Screen < Nyle::Screen
 end
 
 Screen.new.show_all
-Gtk.main
+Nyle.main
 ~~~
 
 ![](images/tut_a50.png)
@@ -240,7 +240,7 @@ class Screen < Nyle::Screen
 end
 
 Screen.new.show_all
-Gtk.main
+Nyle.main
 ~~~
 
 ![](images/tut_a60.png)
@@ -286,7 +286,7 @@ class Screen < Nyle::Screen
 end
 
 Screen.new.show_all
-Gtk.main
+Nyle.main
 ~~~
 
 ![](images/tut_a70_1.png)

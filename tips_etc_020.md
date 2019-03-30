@@ -28,7 +28,7 @@ class Screen < Nyle::Screen
 end
 
 Screen.new.show_all
-Gtk.main
+Nyle.main
 ~~~
 
 [実行結果]
@@ -57,7 +57,7 @@ class Screen < Nyle::Screen
 end
 
 Screen.new.show_all
-Gtk.main
+Nyle.main
 ~~~
 
 [実行結果]
