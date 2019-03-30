@@ -40,6 +40,7 @@
 |12|[mask_shift?](mask_shift-)|[Shift]キーが押されているかどうかの判定||
 |13|[cursor_x](cursor_x)|左右カーソルキーの押下状態を取得|
 |14|[cursor_y](cursor_y)|上下カーソルキーの押下状態を取得|
+|15|[running_time](running_time)|経過時間の取得||
 
 ---
 
@@ -48,11 +49,10 @@
 ||メソッド|概要|備考|
 |:--:|:--|:--|:--|
 |1|[cr](cr)|CairoContextの取得||
-|2|[running_time](running_time)|経過時間の取得||
-|3|[main](main)|Nyleアプリケーションの開始||
-|4|[quit](quit)|Nyleアプリケーションの終了||
-|5|[create_screen](create_screen)|スクリーンオブジェクトの生成||
-|6|[create_frame](create_frame)|フレームオブジェクトの生成||
+|2|[main](main)|Nyleアプリケーションの開始||
+|3|[quit](quit)|Nyleアプリケーションの終了||
+|4|[create_screen](create_screen)|スクリーンオブジェクトの生成||
+|5|[create_frame](create_frame)|フレームオブジェクトの生成||
 
 ---
 

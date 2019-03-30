@@ -55,9 +55,9 @@
     * [mask_shift?](mask_shift-)
     * [[cursor_x]]
     * [[cursor_y]]
+    * [[running_time]]
   * その他メソッド
     * [[cr]]
-    * [[running_time]]
     * [[main]]
     * [[quit]]
     * [[create_screen]]
