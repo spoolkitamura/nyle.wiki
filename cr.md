@@ -30,11 +30,13 @@ CairoContextを取得して必要な処理を記述してください。
 ~~~ruby
 # CairoContextの arcメソッドを使用して円弧を描きます。
 Nyle.cr.arc(100, 100, 30, 0.0, Math::PI)
+Nyle.cr.stroke
 ~~~
 
 ~~~ruby
 # CairoContextの curve_toメソッドを使用してベジェ曲線を描きます。
-Nyle.cr.curve_to(150, 150, 150, 300, 300, 300)
+Nyle.cr.curve_to(150, 150, 150, 400, 300, 300)
+Nyle.cr.stroke
 ~~~
 
 &nbsp;
