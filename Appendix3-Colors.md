@@ -1,6 +1,6 @@
 **Appendix3. カラー定義**
 
-|シンボル|カラー|コード|備考(rcairo旧バージョンでの設定値)|
+|シンボル|カラー|コード|備考<br>(rcairo旧バージョンでの設定値)|
 |:--|:--|:--|:--|
 |:WHITE|![](https://placehold.it/48x20/FFFFFFFF/?text=+)|#FFFFFF||
 |:IVORY|![](https://placehold.it/48x20/FFFFF0FF/?text=+)|#FFFFF0||
