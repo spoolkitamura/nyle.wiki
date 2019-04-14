@@ -1,1 +1,1 @@
-![](https://img.shields.io/badge/Nyle-0.7.1-228B22.svg?longCache=true)&nbsp;&nbsp; *latest version: Nyle 0.7.1*
+![](https://img.shields.io/badge/Nyle-0.7.2-228B22.svg?longCache=true)&nbsp;&nbsp; *latest version: Nyle 0.7.2*

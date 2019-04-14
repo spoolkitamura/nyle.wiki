@@ -1,6 +1,13 @@
 履歴
 ====
 
+### 0.7.2 (2019/04/14)
+#### 不具合修正など
+* 修正: color names due to update `rcairo 1.16.3`
+* 修正: use GLib::Idle.add in `frame.rb`
+
+--
+
 ### 0.7.1 (2019/03/30)
 #### 新機能
 * 追加: [`Nyle.clear`](clear) method
