@@ -167,6 +167,7 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 ### [random_walk.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/random_walk.rb)
 ### [random_walk_trace.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/random_walk_trace.rb)
 ### [random_walk_trace_fadeout.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/random_walk_trace_fadeout.rb)
+### [random_walk_trace_layer.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/random_walk_trace_layer.rb)
 
 ‰æ–Ê‚Ì•`‰æ‹OÕ‚Ìˆá‚¢‚ÉŠÖ‚·‚éƒTƒ“ƒvƒ‹‚Å‚·B  
 
@@ -183,6 +184,11 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 
 ªurandom_walk_trace_fadeout.rbv‚à“¯—l‚Ì“®‚«‚ğ‚µ‚Ü‚·‚ªA  
 &nbsp; &nbsp; “®‚¢‚½‹OÕ‚ªƒtƒF[ƒhƒAƒEƒg‚·‚é‚æ‚¤‚É‚È‚Á‚Ä‚¢‚Ü‚·B  
+
+![](images/b_random_walk_trace_layer.png)
+
+ªurandom_walk_trace_layer.rbv‚ÍŠeƒŒƒCƒ„[‚É¬‚³‚¢ŠÛ(ÔAÂA—ÎA‰©)‚ğ•\¦‚³‚¹A  
+&nbsp; &nbsp; “®‚¢‚½‹OÕ‚ğ‚»‚ê‚¼‚êˆÙ‚È‚éó‘Ô‚Å•\¦‚³‚¹‚Ä‚¢‚Ü‚·B
 
 ---
 
@@ -258,6 +264,17 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 ’l‚ª•ÏX‚³‚ê‚é‚Æ“ñdU‚èq‚Ìƒ‚ƒfƒ‹‚É‚»‚Ì“à—e‚ª‚·‚®‚É”½‰f‚³‚êA‰æ–Êã‚Ì‹““®‚à•Ï‰»‚µ‚Ü‚·B  
 
 ![](images/a_pendulum.png)
+
+---
+
+### [fourier_series.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/application/fourier_series.rb)
+
+ƒt[ƒŠƒG‹‰”‚ğ‰Â‹‰»‚µ‚½ƒTƒ“ƒvƒ‹‚Å‚·B  
+
+‰æ–Ê¶ã‚ÌƒXƒ‰ƒCƒ_[‚É‚æ‚Á‚ÄAd‚Ë‡‚í‚¹‚é”g‚Ì”‚ğ•Ï‚¦‚é‚±‚Æ‚ª‚Å‚«‚Ü‚·B  
+d‚Ë‡‚í‚¹‚ğ‘½‚­‚·‚é‚Ù‚ÇA’Pƒ‚È”gŒ`‚ª‹éŒ`‚É‹ß‚Ã‚¢‚Ä‚¢‚­—lq‚ª‚í‚©‚è‚Ü‚·B  
+
+![](images/a_fourier_series.png)
 
 ---
 

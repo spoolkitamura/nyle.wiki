@@ -1,12 +1,26 @@
 履歴
 ====
 
+### 0.7.3 (2019/05/26)
+#### 新機能
+* 追加: [`Nyle.layer`](layer) method
+
+#### 不具合修正など
+* 修正: bug fix `Nyle.draw_text`
+
+#### サンプルプログラム関連
+* 追加: [`basic/random_walk_trace_layer.rb`](Samples#random_walk_trace_layerrb)
+* 追加: [`application/fourier_series.rb`](Samples#fourier_seriesrb)
+* 修正: `application/pendulum.rb` (use Nyle.layer)
+
+---
+
 ### 0.7.2 (2019/04/14)
 #### 不具合修正など
 * 修正: color names due to update `rcairo 1.16.3`
 * 修正: use GLib::Idle.add in `frame.rb`
 
---
+---
 
 ### 0.7.1 (2019/03/30)
 #### 新機能

@@ -40,6 +40,7 @@
     * [[rotate]]
     * [[scale]]
     * [[save]]
+    * [[layer]]
   * 状態参照系メソッド
     * [screen_width / w](screen_width)
     * [screen_height / h](screen_height)
