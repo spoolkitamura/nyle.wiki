@@ -1,6 +1,17 @@
 履歴
 ====
 
+### 0.7.4 (2019/06/29)
+#### 不具合修正など
+* 拡張: definition of `MouseButton`[(Appendix1)](Appendix1-MouseButtons) and `Keycodes`[(Appendix2)](Appendix2-Keycodes) to use Symbol
+
+#### Samples
+* 修正 `basic/keyboard.rb` to use Symbol
+* 修正 `basic/pause.rb`
+* 修正 `basic/rotation.rb`
+
+--
+
 ### 0.7.3 (2019/05/26)
 #### 新機能
 * 追加: [`Nyle.layer`](layer) method

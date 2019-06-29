@@ -22,7 +22,7 @@ draw_shape(points, {options})
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
 |weight|線の太さ|1以上の整数値|2|
-|color|線の色|「#RRGGBB」の16進形式の文字列コードまたは色を表すシンボル<br>[(Appendix3を参照)](Appendix3-Colors)|:BLACK|
+|color|線の色|色を表すシンボルまたは<br>「#RRGGBB」の16進形式の文字列コード<br>[(Appendix3を参照)](Appendix3-Colors)|:BLACK|
 |a|線の色のα値|0.0～1.0|1.0|
 |fill|塗りつぶし|true &nbsp;&nbsp;&nbsp; 図形を塗りつぶす<br>false &nbsp;&nbsp; 図形を塗りつぶさない|false|
 |close|閉鎖図形<br>(始点と終点の結合)|true &nbsp;&nbsp;&nbsp; 閉鎖図形にする<br>false &nbsp;&nbsp; 閉鎖図形にしない|false|

@@ -29,7 +29,7 @@ load_image(filename, {options})
 
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
-|color_key|透過色|#RGB形式の文字列または色を表すシンボル<br>[(Appendix3を参照)](Appendix3-Colors)|nil|
+|color_key|透過色|色を表すシンボルまたは<br>「#RRGGBB」の16進形式の文字列コード<br>[(Appendix3を参照)](Appendix3-Colors)|nil|
 |sx|拡大率(横方向)|0.1以上の値|1.0|
 |sy|拡大率(縦方向)|0.1以上の値|1.0|
 |cx|抽出範囲の左上x座標||nil|

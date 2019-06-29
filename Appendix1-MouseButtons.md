@@ -1,7 +1,7 @@
 **Appendix1. マウスボタン定義**
 
-|Name|Descripption|Value|
-|:--|:--|:--|
-|MOUSE_L|左ボタン|1|
-|MOUSE_M|中ボタン|2|
-|MOUSE_R|右ボタン|3|
+|シンボル|マウスボタン|定数名|定数値|
+|:--|:--|:--|:--|
+|:MOUSE_L &nbsp;&nbsp; or<br>:L|左ボタン|MOUSE_L|1|
+|:MOUSE_M &nbsp;&nbsp; or<br>:M|中ボタン|MOUSE_M|2|
+|:MOUSE_R &nbsp;&nbsp; or<br>:R|右ボタン|MOUSE_R|3|

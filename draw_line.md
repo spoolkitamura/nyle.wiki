@@ -25,7 +25,7 @@ draw_line(x1, y1, x2, y2, {options})
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
 |weight|線の太さ|1以上の整数値|2|
-|color|線の色|「#RRGGBB」の16進形式の文字列コードまたは色を表すシンボル<br>[(Appendix3を参照)](Appendix3-Colors)|:BLACK|
+|color|線の色|色を表すシンボルまたは<br>「#RRGGBB」の16進形式の文字列コード<br>[(Appendix3を参照)](Appendix3-Colors)|:BLACK|
 |a|線の色のα値|0.0～1.0|1.0|
 |cap|線端の形状|:BUTT &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 通常<br>:ROUND &nbsp;&nbsp;&nbsp;&nbsp; 丸み<br>:SQUARE &nbsp;&nbsp;&nbsp; 角|:BUTT|
 

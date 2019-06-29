@@ -11,9 +11,9 @@ mouse_down?(button)
 
 引数
 
-|名前|説明|
-|:--|:--|
-|button|MOUSE_L &nbsp;&nbsp; 左ボタン<br>MOUSE_M &nbsp; 中ボタン<br>MOUSE_R &nbsp;&nbsp; 右ボタン<br>[(Appendix1を参照)](Appendix1-MouseButtons)|
+|名前|説明|備考|
+|:--|:--|:--|
+|button|ボタンを表すシンボル<br>[(Appendix1を参照)](Appendix1-MouseButtons)<br><br>:L または :MOUSE_L &nbsp;&nbsp; 左ボタン<br>:M または :MOUSE_M &nbsp; 中ボタン<br>:R または :MOUSE_R &nbsp;&nbsp; 右ボタン|[Appendix1](Appendix1-MouseButtons)に記載されている<br>定数名または定数値での指定も有効|
 
 &nbsp;
 
@@ -30,19 +30,19 @@ mouse_down?(button)
 ~~~ruby
 # 左ボタンが押されていれば statusに trueが代入され、
 # 左ボタンが押されていなければ statusに falseが代入されます。
-status = Nyle.mouse_down?(MOUSE_L)
+status = Nyle.mouse_down?(:L)
 ~~~
 
 ~~~ruby
 # 中ボタンが押されていれば statusに trueが代入され、
 # 中ボタンが押されていなければ statusに falseが代入されます。
-status = Nyle.mouse_down?(MOUSE_M)
+status = Nyle.mouse_down?(:M)
 ~~~
 
 ~~~ruby
 # 右ボタンが押されていれば statusに trueが代入され、
 # 右ボタンが押されていなければ statusに falseが代入されます。
-status = Nyle.mouse_down?(MOUSE_R)
+status = Nyle.mouse_down?(:R)
 ~~~
 
 &nbsp;
