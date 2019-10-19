@@ -1,6 +1,10 @@
 履歴
 ====
 
+### 0.7.5 (2019/10/19)
+#### 不具合修正など
+* 修正 `nyle.gemspec` to support gtk3-3.4.x or later
+
 ### 0.7.4 (2019/06/29)
 #### 不具合修正など
 * 拡張: definition of `MouseButton`[(Appendix1)](Appendix1-MouseButtons) and `Keycodes`[(Appendix2)](Appendix2-Keycodes) to use Symbol
